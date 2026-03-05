@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Professional Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Tic Tac Toe 🎉</h1>
+
+    <div>
+      <label>Select Board Size:</label>
+      <input type="number" id="boardSize" value="3" min="3" max="10">
+    </div>
+
+    <h3>Select Player 1 Token:</h3>
+    <div class="gallery" id="gallery1"></div>
+
+    <h3>Select Player 2 Token:</h3>
+    <div class="gallery" id="gallery2"></div>
+
+    <button onclick="startGame()">Start Game</button>
+
+    <div class="status" id="status"></div>
+    <div class="board" id="board"></div>
+    <div class="scores" id="scores"></div>
+    <button onclick="resetGame()">Restart Game</button>
+    <button onclick="resetScores()">Reset Scores</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
